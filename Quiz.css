@@ -1,0 +1,60 @@
+.container{
+    width: 650px;
+    
+    margin: auto;
+    margin-top: 10vh;
+    background: white;
+    color: black;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    border-radius: 30px;
+    padding: 40px;
+    text-align: center;
+    justify-items: center;
+}
+.container h2{
+    font-size: 28px;
+    font-weight: 500;
+}
+.container ul li{
+    display: flex;
+    align-items: center;
+    height: 50px;
+    padding-left: 15px;
+    border: 1px solid grey;
+    border-radius: 8px;
+    margin-bottom: 20px;
+    font-size: 20px;
+    cursor: pointer;
+}
+.container button{
+    margin: auto;
+    width: 250px;
+    height: 60px;
+    background-color: rgb(170, 0, 255);
+    font-size: 25px;
+    color: white;
+    font-weight: 500;
+    border-radius: 20px;
+    cursor: pointer;
+    border: 1px solid rgb(249, 227, 255);
+}
+.container .index{
+    margin: auto;
+    font-size: 18px;
+    color: rgb(49, 49, 49);
+}
+.container .correct{
+    background-color: rgb(221, 255, 170);
+    border: 1px solid rgb(81, 255, 0);
+    transition: all 0.3s ease-in-out;
+}
+.container .wrong{
+    background-color: rgb(255, 212, 212);
+    border: 1px solid rgb(255, 114, 114);
+    transition: all 0.3s ease-in-out;
+}
+h3{
+    font-weight: 400;
+}
